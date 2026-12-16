@@ -1,0 +1,5 @@
+Primes checked: 45 (all entries for 7..199, sampled 1093 and 3511)
+ordinary/ordinary 97150 passed, 46026 sign errors detected in negative control
+ordinary/exceptional 19590 passed, 19590 sign errors detected in negative control
+exceptional/ordinary 19581 passed, 19581 sign errors detected in negative control
+exceptional/exceptional 3966 passed, 355 sign errors detected in negative control

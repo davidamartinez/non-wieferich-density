@@ -1,0 +1,14 @@
+This project includes portions of Henrik Bachmann's Lean formalization
+https://github.com/henrik3141/NonWolstenholmeWieferichLean
+published under Apache License 2.0. See LICENSE.
+
+FermatInput.lean adapts NonWolstenholme/Wieferich/Fermat.lean through fq_third.
+Ramps.lean adapts NonWolstenholme/Asymp.lean through primeRamp_lin.
+Anchor.lean uses the polynomial lemma ip1_indep from
+NonWolstenholme/Wieferich/Interp1.lean, qualifying Polynomial.X.
+DetBound.lean adapts the diagonalization method of NonWolstenholme/RankVal.lean
+to integer divisibility. Module headers, imports and namespaces differ.
+The remaining arguments build on Bachmann's mathematical paper
+https://arxiv.org/abs/2612.09531 and on Lean's Mathlib.
+
+Converse.lean extends the binomial-sum proofs from FermatInput.lean to keep the Fermat quotient.

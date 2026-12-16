@@ -1,0 +1,56 @@
+name = "wieferich"
+defaultTargets = ["Check", "ExactRank", "Discount"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+
+[[lean_lib]]
+name = "PoleAudit"
+
+[[lean_lib]]
+name = "SquareAudit"
+
+[[lean_lib]]
+name = "FermatInput"
+[[lean_lib]]
+name = "Shift"
+[[lean_lib]]
+name = "Entries"
+[[lean_lib]]
+name = "Reduction"
+[[lean_lib]]
+name = "FourBlocks"
+[[lean_lib]]
+name = "FullRank"
+[[lean_lib]]
+name = "DetBound"
+[[lean_lib]]
+name = "Integral"
+[[lean_lib]]
+name = "FiniteBound"
+[[lean_lib]]
+name = "Anchor"
+[[lean_lib]]
+name = "Ramps"
+[[lean_lib]]
+name = "Size"
+[[lean_lib]]
+name = "Weights"
+[[lean_lib]]
+name = "Combine"
+[[lean_lib]]
+name = "Density"
+[[lean_lib]]
+name = "Check"
+
+[[lean_lib]]
+name = "Converse"
+
+[[lean_lib]]
+name = "ExactRank"
+
+[[lean_lib]]
+name = "Discount"

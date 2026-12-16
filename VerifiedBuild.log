@@ -1,0 +1,106 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+ℹ [7681/7705] Built SquareAudit (6.3s)
+info: SquareAudit.lean:64:0: 'SquareAudit.square_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquareAudit.lean:65:0: 'SquareAudit.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquareAudit.lean:66:0: 'SquareAudit.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7683/7711] Built FermatInput (2.5s)
+ℹ [7687/7713] Built PoleAudit (1.2s)
+info: PoleAudit.lean:39:0: 'PoleAudit.hit_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PoleAudit.lean:40:0: 'PoleAudit.hit_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PoleAudit.lean:41:0: 'PoleAudit.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PoleAudit.lean:42:0: 'PoleAudit.anchors' depends on axioms: [propext, Quot.sound]
+info: PoleAudit.lean:43:0: 'PoleAudit.weight' depends on axioms: [propext, Quot.sound]
+✔ [7691/7726] Built Shift (2.3s)
+✔ [7693/7726] Built Entries (1.6s)
+✔ [7695/7731] Built Ramps (4.3s)
+✔ [7700/7734] Built Reduction (1.9s)
+ℹ [7704/7734] Built FourBlocks (1.5s)
+info: FourBlocks.lean:105:0: 'Blocks.gg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourBlocks.lean:106:0: 'Blocks.gb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourBlocks.lean:107:0: 'Blocks.bg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourBlocks.lean:108:0: 'Blocks.bb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourBlocks.lean:109:0: 'Blocks.rank_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7706/7734] Built FullRank (2.3s)
+info: FullRank.lean:113:0: 'Blocks.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FullRank.lean:114:0: 'Blocks.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FullRank.lean:115:0: 'Blocks.fullRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7708/7734] Built DetBound (1.5s)
+info: DetBound.lean:71:0: 'Blocks.det_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7709/7734] Built Integral (1.8s)
+info: Integral.lean:113:0: 'Blocks.A_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7712/7734] Built FiniteBound (1.7s)
+info: FiniteBound.lean:48:0: 'Blocks.concreteRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteBound.lean:49:0: 'Blocks.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7714/7734] Built Weights (11s)
+ℹ [7716/7734] Built Anchor (2.8s)
+info: Anchor.lean:169:0: 'Blocks.anchor17' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7718/7734] Built Converse (2.3s)
+info: Converse.lean:280:0: 'Blocks.rankCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Converse.lean:298:0: 'Blocks.rankWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7719/7734] Built Size (4.9s)
+info: Size.lean:204:0: 'Blocks.asympDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7722/7734] Built ExactRank (1.8s)
+info: ExactRank.lean:233:0: 'Blocks.exactRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactRank.lean:234:0: 'Blocks.exactRankWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7723/7734] Built Combine (2.1s)
+ℹ [7727/7734] Built Density (2.2s)
+info: Density.lean:145:0: 'Blocks.nonWieferich_lower_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7729/7734] Built Check (1.7s)
+info: Check.lean:27:0: theorem base_two_nonWieferich_density : 10 / 11 - √(13 / 22) ≤
+  liminf (fun x => ↑(#({p ∈ Icc 0 x | Nat.Prime p ∧ 2 < p ∧ ¬2 ^ (p - 1) ≡ 1 [MOD p ^ 2]})) / ↑x.primeCounting) atTop :=
+have H := fun x =>
+  id
+    ((fun {α} s s_1 e_s => e_s ▸ Eq.refl #s) ({p ∈ Icc 0 x | Nat.Prime p ∧ 2 < p ∧ ¬2 ^ (p - 1) ≡ 1 [MOD p ^ 2]})
+      (filter Blocks.qualifies x.primesLE)
+      (ext fun p =>
+        have H1 := Nat.one_le_pow (p - 1) 2 (of_decide_eq_true (id (Eq.refl true)));
+        have H2 :=
+          Eq.mpr (id (congrArg (fun _a => _a ↔ p ^ 2 ∣ 2 ^ (p - 1) - 1) (propext Nat.ModEq.comm)))
+            (Eq.mpr (id (congrArg (fun _a => _a ↔ p ^ 2 ∣ 2 ^ (p - 1) - 1) (propext (Nat.modEq_iff_dvd' H1)))) Iff.rfl);
+        of_eq_true
+          (Eq.trans
+            (congr
+              (congrArg Iff
+                (Eq.trans mem_filter._simp_1
+                  (congr
+                    (congrArg And
+                      (Eq.trans mem_Icc._simp_1
+                        (Eq.trans (congrFun' (congrArg And zero_le._simp_1) (p ≤ x)) (true_and (p ≤ x)))))
+                    (congrArg (And (Nat.Prime p)) (congrArg (And (2 < p)) (congrArg Not (propext H2)))))))
+              (Eq.trans
+                (Eq.trans
+                  (congrFun'
+                    (congrArg Membership.mem
+                      (filter.congr_simp Blocks.qualifies Blocks.qualifies (Eq.refl Blocks.qualifies) x.primesLE
+                        (filter Nat.Prime (Icc 0 x)) (Nat.primesLE_eq_filter_Icc_zero x)))
+                    p)
+                  mem_filter._simp_1)
+                (Eq.trans
+                  (congrFun'
+                    (congrArg And
+                      (Eq.trans mem_filter._simp_1
+                        (congrFun'
+                          (congrArg And
+                            (Eq.trans mem_Icc._simp_1
+                              (Eq.trans (congrFun' (congrArg And zero_le._simp_1) (p ≤ x)) (true_and (p ≤ x)))))
+                          (Nat.Prime p))))
+                    (2 < p ∧ ¬p ^ 2 ∣ 2 ^ (p - 1) - 1))
+                  base_two_nonWieferich_density._simp_1_1)))
+            (iff_self (p ≤ x ∧ Nat.Prime p ∧ 2 < p ∧ ¬p ^ 2 ∣ 2 ^ (p - 1) - 1)))));
+Eq.mpr
+  (id
+    (congrArg (LE.le (10 / 11 - √(13 / 22)))
+      (congrFun'
+        (congrArg liminf
+          (funext fun x => congrFun' (congrArg HDiv.hDiv (congrArg Nat.cast ((fun x => H x) x))) ↑x.primeCounting))
+        atTop)))
+  Blocks.density
+info: Check.lean:28:0: 'base_two_nonWieferich_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7732/7734] Built Discount (3.3s)
+info: Discount.lean:243:0: 'Blocks.improvedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Discount.lean:244:0: 'base_two_nonWieferich_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Discount.lean:266:0: 'base_two_nonWieferich_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7734 jobs).
+'Blocks.improvedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'base_two_nonWieferich_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'base_two_nonWieferich_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
